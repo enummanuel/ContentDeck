@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ContentDeck Workspace</title>
+  <link rel="stylesheet" href="./dashboard.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dashboard-body">
+
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <i class="fa-solid fa-layer-group"></i>
+      <span>ContentDeck</span>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#title-hub" class="nav-item active">
+        <i class="fa-solid fa-lightbulb"></i> Title Drafts
+      </a>
+      <a href="#script-studio" class="nav-item">
+        <i class="fa-solid fa-pen-nib"></i> Script Studio
+      </a>
+      <a href="#visual-schedule" class="nav-item">
+        <i class="fa-solid fa-calendar-days"></i> Content Schedule
+      </a>
+      <a href="#landing-page" class="nav-item" target="_blank">
+        <i class="fa-solid fa-house"></i> Landing Page
+      </a>
+    </nav>
+
+    <button id="devLogoutBtn" class="logout-btn">
+      <i class="fa-solid fa-right-from-bracket"></i> Log Out
+    </button>
+  </aside>
+
+  <main class="dashboard-main">
+    
+    <header class="dash-header">
+      <div class="header-title">
+        <h1>Script Studio & Content Planner</h1>
+        <p>Welcome back, <strong id="displayUsername">Creator</strong></p>
+      </div>
+</header>
+
+    <section id="title-hub" class="deck-section active-section">
+      <div class="section-header">
+        <h2><i class="fa-solid fa-lightbulb"></i> Script Title & Idea Vault</h2>
+      </div>
+
+      <div class="deck-card-form">
+        <input type="text" id="newIdeaTitle" class="title-input" placeholder="Enter video or script title idea...">
+        <div class="form-row">
+          <select id="ideaPlatform" class="select-input">
+            <option value="TikTok">TikTok</option>
+            <option value="YouTube">YouTube</option>
+            <option value="X">X (Twitter)</option>
+            <option value="LinkedIn">LinkedIn</option>
+            <option value="Instagram">Instagram</option>
+          </select>
+          <button id="addIdeaBtn" class="btn-primary">+ Add Title Idea</button>
+        </div>
+      </div>
+
+      <div id="ideasGrid" class="schedule-grid">
+      </div>
+    </section>
+
+    <section id="script-studio" class="deck-section">
+      <div class="section-header">
+        <h2><i class="fa-solid fa-file-lines"></i> Script Editor</h2>
+        <button id="exportBtn" class="btn-gradient-sm">
+          <i class="fa-solid fa-download"></i> One-Click Export
+        </button>
+      </div>
+
+      <div class="studio-grid">
+        <div class="editor-column">
+          <input type="text" id="scriptTitle" class="title-input" placeholder="Script Title (e.g., SMC Liquidity Sweep Breakdown)...">
+
+          <div class="platform-tags">
+            <span class="tag-label">Target Platform:</span>
+            <label class="tag-chip"><input type="checkbox" value="TikTok"> TikTok</label>
+            <label class="tag-chip"><input type="checkbox" value="YouTube"> YouTube</label>
+            <label class="tag-chip"><input type="checkbox" value="X"> X</label>
+            <label class="tag-chip"><input type="checkbox" value="LinkedIn"> LinkedIn</label>
+            <label class="tag-chip"><input type="checkbox" value="Instagram"> Instagram</label>
+          </div>
+
+          <textarea id="scriptBody" class="script-textarea" placeholder="Start typing your script here... Content is automatically saved locally in your browser."></textarea>
+
+          <div class="editor-actions">
+            <button id="saveDraftBtn" class="btn-primary">Save to Studio</button>
+            <span id="saveStatus" class="save-status-text">Auto-saved locally</span>
+          </div>
+        </div>
+
+        <div class="metrics-panel">
+          <h3><i class="fa-solid fa-stopwatch"></i> Speak-Time Calculator</h3>
+          
+          <div class="metric-card highlight">
+            <span class="metric-label">Est. Speaking Time</span>
+            <h2 id="speakTimeDisplay">0m 0s</h2>
+            <small>Based on ~130 words/min pace</small>
+          </div>
+
+          <div class="metric-card">
+            <span class="metric-label">Total Words</span>
+            <h3 id="wordCountDisplay">0 words</h3>
+          </div>
+
+          <div class="metric-card">
+            <span class="metric-label">Character Count</span>
+            <h3 id="charCountDisplay">0 characters</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visual-schedule" class="deck-section">
+      <div class="section-header">
+        <h2><i class="fa-solid fa-calendar-week"></i> Content Schedule & Tracker</h2>
+      </div>
+
+      <div id="scheduleGrid" class="schedule-grid">
+      </div>
+    </section>
+
+  </main>
+
+  <script src="./dashboard-dev.js"></script>
+</body>
+</html>

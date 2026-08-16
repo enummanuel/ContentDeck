@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="form-parent-container">
+  <div class="auth-card">
+    
+    <a href="index.html" class="back-home-link">
+      <i class="fa-solid fa-arrow-left"></i> Back to Home
+    </a>
+
+    <div class="form-container">
+      <form id="signupForm" class="auth-form">
+        <h2>Sign Up</h2>
+        
+        <!-- INLINE MESSAGE CONTAINER -->
+        <div id="formMessage" class="form-message"></div>
+
+        <div class="input-group">
+          <input type="text" placeholder="Username" required>
+          <i class="fa-regular fa-user"></i>
+        </div>
+
+        <div class="input-group">
+          <input type="email" placeholder="Email" required>
+          <i class="fa-regular fa-envelope"></i>
+        </div>
+
+        <div class="input-group">
+          <input type="password" placeholder="Password" required>
+          <i class="fa-solid fa-lock"></i>
+        </div>
+
+        <button type="submit" class="btn-gradient">Sign Up</button>
+
+        <p class="toggle-text">
+          Already have an account? <a href="login.html">Login</a>
+        </p>
+      </form>
+    </div>
+
+    <div class="banner-container">
+      <div class="banner-content">
+        <h1>JOIN US<br>TODAY!</h1>
+        <p>Create an account to start getting access to your space.</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+  <script src="auth.js"></script>
+</body>
+</html>
